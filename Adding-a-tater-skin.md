@@ -34,5 +34,6 @@ A single texture isn't enough? No worries, you can add animated ones using the s
     "3" : "optionalSubFolder/my_animated_tater_3.png"
   }
 ```
-Keep in mind that these names are just examples, and you're also **not** limited to having one animated tater per `.json` file!
+If you're familiar with `.mcmeta` files, this should seem familiar. Keep in mind that these names are just examples, and you're also **not** limited to having one animated tater per `.json` file!
+
 3. After that, it's exactly the same as steps 5 and 6 from **Adding a tater skin - Simple**, except this time you'll need a bunch of textures. If you expected interpolation, I'm sorry, but you'll have to use blockmodels.
