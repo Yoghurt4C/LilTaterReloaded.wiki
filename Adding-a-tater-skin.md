@@ -20,7 +20,7 @@ The amount of lines doesn't really matter. Using underscores is best practice fo
 A single texture isn't enough? No worries, you can add animated ones using the same exact json!
 1. Retread the steps from **Adding a tater skin - Simple** up to step 4.
 2. Fill in an entry like this:
-```
+```json
 "my_animated_tater": {
     "animation": {
       "frametime": "20",
