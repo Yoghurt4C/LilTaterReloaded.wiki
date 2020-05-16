@@ -1,4 +1,4 @@
-## Adding a tater skin - Simple
+## Adding a Tater Skin - Simple
 So, you want to add your own tater, but you're not sure how it's done? Don't worry, it's really simple.
 
 1. First of all, you'll need a [resource pack](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack).
@@ -16,7 +16,7 @@ The amount of lines doesn't really matter. Using underscores is best practice fo
 5. Now that you've defined a `.json` with your taters, you can provide textures for them! Locate to `assets/modid/textures/tater/` and add your textures there. Since you're using this method, you can't just scribble something in a file and expect it to perfectly wrap around the tater, so you'll probably want to use the default `assets/ltr/textures/tater/lil_tater.png` as a template. _You can do steps 4 and 5 the opposite order, but this way you won't forget about filling in the `.json` file._
 6. After you've put your texture in the aforementioned folder, just load the game. Since you've named your tater `"my_cool_tater"`, try putting a tater in an anvil and naming it `my cool tater`!
 
-## Adding a tater skin - Animated
+## Adding a Tater Skin - Animated
 A single texture isn't enough? No worries, you can add animated ones using the same exact json!
 1. Retread the steps from **Adding a tater skin - Simple** up to step 4.
 2. Fill in an entry like this:
