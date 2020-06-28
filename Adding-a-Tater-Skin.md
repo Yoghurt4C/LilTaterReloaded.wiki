@@ -2,7 +2,7 @@
 So, you want to add your own tater, but you're not sure how it's done? Don't worry, it's really simple.
 
 1. First of all, you'll need a [resource pack](https://minecraft.gamepedia.com/Tutorials/Creating_a_resource_pack).
-2. Once you have one, you'll want to locate to `assets/modid/powertaters/liltaterreloaded/`. If you're not adding LTR compat to your own mod, just use `ltr` as the modid.
+2. Once you have one, you'll want to locate to `assets/modid/powertaters/liltaterreloaded/`. If you're not adding LTR compat to your own mod, just use `ltr` as the modid. **However, do know that the modid you use _must_ be the same for the json path and the texture path!**
 3. Then, you'll want to create a `.json` file. Just think of some cool filename, it doesn't matter... As long as you don't end up conflicting with someone else. Being distinct is for the best.
 4. Fill your `.json` file in like this:
 ```json
