@@ -1,7 +1,10 @@
 ## Adding Data-Driven Trade Offers
 Lil Tater Reloaded also offers a system to add custom Trade Offers to all kinds of Villagers (except Wandering Traders as of *the latest version*). Why? Because I wanted to add my own trade offers and decided to take it up a notch.
 
-If you're interested in using these, you should first acquaint yourself with how Mojang handles things. [A rough outline of the mechanics and vanilla economy can be found on this wiki](https://minecraft.gamepedia.com/Trading#Mechanics). Actually adding Trade Offers can be done by:
+If you're interested in using these, you should first acquaint yourself with how Mojang handles things. [A rough outline of the mechanics and vanilla economy can be found on this wiki](https://minecraft.gamepedia.com/Trading#Mechanics).
+**⚠️Currently, Trade Offers can't be reloaded! You have to restart the server (or the entire client, if you're testing in SSP) to refresh the pool!⚠️** 
+
+ Actually adding Trade Offers can be done by:
 1. Navigating to your data pack (`data/modid/)` and going to the `trades/tater/` subfolder:
 
 <p align=center><img src="https://i.imgur.com/3VmiEtO.png"></p>
