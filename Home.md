@@ -10,4 +10,4 @@ Acquaint yourself with https://ehwuts.github.io/LilTaterReloaded/index.html if y
 ### Compat:
 [Adding Trade Offers using LibDP (1.16.2+)](https://github.com/Yoghurt4C/LilTaterReloaded/wiki/Adding-Data-Driven-Trade-Offers-(LibDP-Compat))
 
-[Adding Trade Offers using LibCP (1.16-pre2 - 1.16.1)](https://github.com/Yoghurt4C/LilTaterReloaded/wiki/Adding-Data-Driven-Trade-Offers-(LibCD-Compat---Legacy))
+[Adding Trade Offers using LibCD (1.16-pre2 - 1.16.1)](https://github.com/Yoghurt4C/LilTaterReloaded/wiki/Adding-Data-Driven-Trade-Offers-(LibCD-Compat---Legacy))
