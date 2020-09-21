@@ -6,3 +6,8 @@ Acquaint yourself with https://ehwuts.github.io/LilTaterReloaded/index.html if y
 [Adding your own tater, the "vanilla" way](https://github.com/Yoghurt4C/LilTaterReloaded/wiki/Adding-a-Tater-Model)
 
 [Adding new accessories for taters](https://github.com/Yoghurt4C/LilTaterReloaded/wiki/Adding-an-Accessory)
+
+### Compat:
+[Adding Trade Offers using LibDP](https://github.com/Yoghurt4C/LilTaterReloaded/wiki/Adding-Data-Driven-Trade-Offers-(LibDP-Compat))
+
+[Adding Trade Offers using LibCP](https://github.com/Yoghurt4C/LilTaterReloaded/wiki/Adding-Data-Driven-Trade-Offers-(LibCD-Compat---Legacy))
