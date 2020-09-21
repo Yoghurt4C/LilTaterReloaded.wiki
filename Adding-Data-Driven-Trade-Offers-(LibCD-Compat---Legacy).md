@@ -1,4 +1,4 @@
-## Adding Data Driven Trade Offers - LibCD Compat
+## Adding Data Driven Trade Offers - LibCD Compat (Legacy)
 If you're too lazy to stamp dozens of JSONs, you can use LibCD to add *(and remove Trade Offers added via LTR's system)* Trade Offers.
 
 1. Navigate to your data pack (`data/modid/`), then go to the `tweakers/` subfolder.
